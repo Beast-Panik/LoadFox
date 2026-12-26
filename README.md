@@ -80,6 +80,7 @@ Gray means that there is no connection, the window then says why.
   the safer choice, best with a user of its own that has few rights. One-time codes are not supported.
 - **Refused login:** the program does not try again by itself, so the server does not lock you out. After other interruptions it reconnects on its own.
 - **Look:** name at the side, on top or hidden, width, and numbers in the bars can be set for all servers together.
+  Names that are too long for their field can run through once every 5 to 60 seconds ("Long names", off by default).
   With "Show every core" turned off, the field is narrower and has two plain bars, CPU in blue above RAM in orange.
 
 ## When the display disappears
