@@ -45,6 +45,9 @@ The pictures show sample values. Only one of the windows is open at a time.
 - **At the side:** or it becomes a bar at the left or right edge of a monitor. Windows keeps its space free, like that of the taskbar, so maximized
   windows end next to it. There are four forms: narrow with the fields one below the other or with large numbers colored by load, wide with a card for
   every field or as a list, which suits many servers best. The space is free again as soon as you choose another place or quit the program.
+  It can also hide and only come out while the mouse is at the edge of the screen. Then it either covers the windows, or it moves the window in use
+  aside and gives it its old place and size back afterwards. It stays away while a mouse button is
+  pressed, at the upper right corner with the button for closing windows, and while a full-screen program is running.
 - **Arrangement:** drag the fields to where you want them, or hide them. Click a field or separator to change its options.
   With the keyboard, up and down select, left and right move, and Del removes. Changes can be undone.
 - **Separators:** line, dots, gap, color edge, area, symbol and text can be put between the fields, each as often as you like.
