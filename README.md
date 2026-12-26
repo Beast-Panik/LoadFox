@@ -41,7 +41,7 @@ The pictures show sample values. Only one of the windows is open at a time.
   Their space can be changed. An area can also reach behind the fields after it, up to the next separator.
 - **Servers:** CPU and RAM of up to 10 Linux servers, see below.
 - **Updates:** once a day the program asks GitHub for a newer version and tells you about it. It only downloads and installs after a click, and only
-  if the checksum matches. The search can be turned off in the settings, page "General". Nothing about your PC is sent.
+  if the checksum matches. The settings show it in orange on the page "About", where you can also search yourself or turn the daily search off. Nothing about your PC is sent.
 - **Language:** English or German, selectable in the settings. At first it follows Windows. English is available from version 0.5.0 on.
 - **Right-click:** opens a short menu, "Settings …" leads to all options. Changes apply immediately. The icon in the system tray has the same menu, even while the display is hidden.
 - **Double-click:** Task Manager.
