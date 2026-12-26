@@ -50,7 +50,8 @@ Settings (`LoadFox.ini`), the confirmed servers (`known_hosts`) and the error lo
 
 ## Servers
 
-Each server gets a small field with two bars, CPU in blue and RAM in orange. Mouse over it: history, cores, network, disk and uptime.
+Each server gets a small field: one bar for every core, green, yellow or red by its load, with the load of the whole CPU on top, and an orange column for RAM.
+Mouse over it: history, cores, network, disk and uptime.
 Gray means that there is no connection, the window then says why.
 
 - **Suggestions:** servers from your SSH configuration and your list of known servers are offered with one click. The program reads
@@ -65,6 +66,7 @@ Gray means that there is no connection, the window then says why.
   the safer choice, best with a user of its own that has few rights. One-time codes are not supported.
 - **Refused login:** the program does not try again by itself, so the server does not lock you out. After other interruptions it reconnects on its own.
 - **Look:** name at the side, on top or hidden, width, and numbers in the bars can be set for all servers together.
+  With "Show every core" turned off, the field is narrower and has two plain bars, CPU in blue above RAM in orange.
 
 ## When the display disappears
 
