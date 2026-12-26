@@ -1,6 +1,6 @@
 # LoadFox
 
-Shows CPU, RAM, GPU and network load, the battery and your Linux servers right in the Windows 11 taskbar, free on the desktop or as a bar at the side.
+Shows CPU, RAM, GPU, network and disk load, the battery and your Linux servers right in the Windows 11 taskbar, free on the desktop or as a bar at the side.
 Runs on 64-bit Windows 11.
 
 Made by [kiez.dev](https://kiez.dev).
@@ -27,18 +27,25 @@ The pictures show sample values. Only one of the windows is open at a time.
 - **Install:** get `LoadFox-Setup-<version>.exe` from the [download page](https://github.com/Beast-Panik/LoadFox/releases/latest) and run it.
   It installs to `C:\Program Files\LoadFox`, Windows asks for administrator rights once.
   To remove it, use "Installed apps" in the Windows settings. This also deletes the settings and stored passwords.
-- **Mouse over CPU:** load of every core, grouped into performance, efficiency and low-power efficiency cores.
-- **Mouse over RAM, GPU or network:** history of the last minutes (up to 15). For the network, Down is blue and Up is orange.
+- **Mouse over CPU:** load of every core, grouped into performance, efficiency and low-power efficiency cores. Above it clock rate, temperature and
+  power, below it the five programs that need the most.
+- **Mouse over RAM:** history, and the five programs that use the most memory. Programs with the same name are added up, the number of them is in brackets.
+  They are only measured while the window is open.
+- **Mouse over GPU, network or disk:** history of the last minutes (up to 15). For the network, Down is blue and Up is orange, for the disk it is reading and writing.
 - **Network:** arrow down = Down (received), arrow up = Up (sent). The words can be hidden in the settings to save space.
   Behind the values you see the last 60 readings, Down in blue and Up in orange. Each row has its own scale up to its highest value
   (at least 100 KB/s). To compare the two, use the window that opens on hover.
+- **Disk:** R = reading, W = writing, of all disks in the PC together. The words can be shown instead of the letters. The window also tells how busy
+  the busiest disk is and how much space is free on every drive, in red if less than 10% are left. Network drives are left out.
+- **Temperature:** can be added as a small field in the settings, off at first. Windows tells the temperature of one sensor in the PC, which is not
+  always the processor, and never that of single cores. Fans are not shown. Not every PC tells temperature or power, then they are left out.
 - **Connection speed:** enter the speed for Down and Up in Mbit/s in the settings to also see the load in percent.
   All network traffic of the PC is measured, including your home network, so more than 100% is possible.
 - **Battery (laptops):** level with a graph of the last half hour and a bolt while charging. Mouse over it: history of up to 12 hours, charging or
   discharging power, remaining time, battery health and charge cycles, as far as the laptop reports them. PCs without a battery do not show the field.
   "With text and graph" can be turned off to save space, then a small battery symbol takes its place.
 - **Colors by load:** can be turned on in the settings, off at first. Green below 60%, yellow from 60%, red from 85%, also for every single core.
-  For the network this needs the connection speed. The battery works the other way round: red below 20%, yellow below 40%.
+  For the disk the time counts in which it is busy, the temperature is yellow from 75 °C and red from 90 °C. For the network this needs the connection speed. The battery works the other way round: red below 20%, yellow below 40%.
 - **Position in the taskbar:** far left, left of the Start button, right next to the apps, or next to the system tray (default).
 - **Free on the desktop:** instead of the taskbar, the display can stand anywhere on any monitor, as one row, as a block or as a column.
   Move it with the mouse, it snaps to the edges of the screen. It can be locked in place, and it can stay behind all windows instead of in front.
