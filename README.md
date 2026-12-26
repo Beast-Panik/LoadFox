@@ -51,7 +51,7 @@ Settings (`LoadFox.ini`), the confirmed servers (`known_hosts`) and the error lo
 ## Servers
 
 Each server gets a small field: one bar for every core, green, yellow or red by its load, with the load of the whole CPU on top, and an orange column for RAM.
-Mouse over it: history, cores, network, disk and uptime.
+Mouse over it: full name, IP address, history, cores, network, disk and uptime. Click the IP address to copy it.
 Gray means that there is no connection, the window then says why.
 
 - **Suggestions:** servers from your SSH configuration and your list of known servers are offered with one click. The program reads
