@@ -1,0 +1,77 @@
+# LoadFox
+
+Shows CPU, RAM, GPU and network load, the battery and your Linux servers right in the Windows 11 taskbar. Runs on 64-bit Windows 11.
+
+Made by [kiez.dev](https://kiez.dev).
+
+> **Deutsch:** Programm und Installer gibt es auch auf Deutsch. Auf einem deutschen Windows erscheinen sie von selbst so,
+> umschalten lässt sich die Sprache in den Einstellungen des Programms.
+
+LoadFox was called "Lastanzeige" before version 0.12. The installer takes over settings, servers and passwords.
+
+![Display in the taskbar with the windows for cores, network and memory](docs/overview.png)
+
+Settings with the editor and the window for a server, the taskbar with colors by load:
+
+![Settings window, window for a server and taskbar with colors by load](docs/settings.png)
+
+The pictures show sample values. Only one of the windows is open at a time.
+
+## Usage
+
+- **Install:** get `LoadFox-Setup-<version>.exe` from the [download page](https://github.com/Beast-Panik/LoadFox/releases/latest) and run it.
+  It installs to `C:\Program Files\LoadFox`, Windows asks for administrator rights once.
+  To remove it, use "Installed apps" in the Windows settings. This also deletes the settings and stored passwords.
+- **Mouse over CPU:** load of every core, grouped into performance, efficiency and low-power efficiency cores.
+- **Mouse over RAM, GPU or network:** history of the last minutes (up to 15). For the network, Down is blue and Up is orange.
+- **Network:** arrow down = Down (received), arrow up = Up (sent). The words can be hidden in the settings to save space.
+  Behind the values you see the last 60 readings, Down in blue and Up in orange. Each row has its own scale up to its highest value
+  (at least 100 KB/s). To compare the two, use the window that opens on hover.
+- **Connection speed:** enter the speed for Down and Up in Mbit/s in the settings to also see the load in percent.
+  All network traffic of the PC is measured, including your home network, so more than 100% is possible.
+- **Battery (laptops):** level with a graph of the last half hour and a bolt while charging. Mouse over it: history of up to 12 hours, charging or
+  discharging power, remaining time, battery health and charge cycles, as far as the laptop reports them. PCs without a battery do not show the field.
+  "With text and graph" can be turned off to save space, then a small battery symbol takes its place.
+- **Colors by load:** can be turned on in the settings, off at first. Green below 60%, yellow from 60%, red from 85%, also for every single core.
+  For the network this needs the connection speed. The battery works the other way round: red below 20%, yellow below 40%.
+- **Position:** far left, left of the Start button, right next to the apps, or next to the system tray (default).
+- **Arrangement:** drag the fields to where you want them, or hide them. Click a field or separator to change its options.
+  With the keyboard, up and down select, left and right move, and Del removes. Changes can be undone.
+- **Separators:** line, dots, gap, color edge, area, symbol and text can be put between the fields, each as often as you like.
+  Their space can be changed. An area can also reach behind the fields after it, up to the next separator.
+- **Servers:** CPU and RAM of up to 10 Linux servers, see below.
+- **Updates:** once a day the program asks GitHub for a newer version and tells you about it. It only downloads and installs after a click, and only
+  if the checksum matches. The search can be turned off in the settings, page "General". Nothing about your PC is sent.
+- **Language:** English or German, selectable in the settings. At first it follows Windows. English is available from version 0.5.0 on.
+- **Right-click:** opens a short menu, "Settings …" leads to all options. Changes apply immediately. The icon in the system tray has the same menu, even while the display is hidden.
+- **Double-click:** Task Manager.
+
+Settings (`LoadFox.ini`), the confirmed servers (`known_hosts`) and the error log (`LoadFox.log`) are in `%APPDATA%\LoadFox`.
+
+## Servers
+
+Each server gets a small field with two bars, CPU in blue and RAM in orange. Mouse over it: history, cores, network, disk and uptime.
+Gray means that there is no connection, the window then says why.
+
+- **Suggestions:** servers from your SSH configuration and your list of known servers are offered with one click. The program reads
+  `~/.ssh/config` and `~/.ssh/known_hosts` for that. Of key files it only looks at the names, it does not open them.
+- **Add one yourself:** "Settings …", page "Server". Enter address and user, choose an SSH key or a password, and press "Connect".
+  A name from your SSH configuration (`~/.ssh/config`) works as address too.
+- **On the server** nothing is installed or changed. It needs Linux and an SSH login, no administrator rights. The program uses the SSH client
+  that comes with Windows, keeps one connection open and reads what Linux offers to everyone (`/proc` and `df`) every 2, 5 or 10 seconds.
+- **First connection:** the program shows the fingerprint of the server and only continues once you confirm it. If the key of a server
+  changes later, the connection stops before any password is sent. Servers in your own `~/.ssh/known_hosts` count as known.
+- **Passwords**, also those of key files, are kept in the Windows Credential Manager, never in the settings file or a command line. An SSH key is
+  the safer choice, best with a user of its own that has few rights. One-time codes are not supported.
+- **Refused login:** the program does not try again by itself, so the server does not lock you out. After other interruptions it reconnects on its own.
+- **Look:** name at the side, on top or hidden, width, and numbers in the bars can be set for all servers together.
+
+## When the display disappears
+
+It hides instead of covering something:
+
+- when there is no room on the taskbar. Before that, at the chosen position, it first shrinks the space of the separators, then drops "Down" and "Up",
+  then the network percentages, then the graphs, and only if that is not enough it moves to the other side of the Start button
+- while a full-screen program is running or the taskbar is hidden
+- with a vertical taskbar (not supported yet)
+- when Windows no longer reveals where the icons are, for example after a major update
