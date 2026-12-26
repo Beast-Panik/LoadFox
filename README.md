@@ -1,6 +1,7 @@
 # LoadFox
 
-Shows CPU, RAM, GPU and network load, the battery and your Linux servers right in the Windows 11 taskbar. Runs on 64-bit Windows 11.
+Shows CPU, RAM, GPU and network load, the battery and your Linux servers right in the Windows 11 taskbar, free on the desktop or as a bar at the side.
+Runs on 64-bit Windows 11.
 
 Made by [kiez.dev](https://kiez.dev).
 
@@ -14,6 +15,10 @@ LoadFox was called "Lastanzeige" before version 0.12. The installer takes over s
 Settings with the editor and the window for a server, the taskbar with colors by load:
 
 ![Settings window, window for a server and taskbar with colors by load](docs/settings.png)
+
+The other places: free on the desktop as a row, block or column, and the four forms at the side of the screen:
+
+![Display free on the desktop and as a bar at the side](docs/places.png)
 
 The pictures show sample values. Only one of the windows is open at a time.
 
@@ -34,7 +39,12 @@ The pictures show sample values. Only one of the windows is open at a time.
   "With text and graph" can be turned off to save space, then a small battery symbol takes its place.
 - **Colors by load:** can be turned on in the settings, off at first. Green below 60%, yellow from 60%, red from 85%, also for every single core.
   For the network this needs the connection speed. The battery works the other way round: red below 20%, yellow below 40%.
-- **Position:** far left, left of the Start button, right next to the apps, or next to the system tray (default).
+- **Position in the taskbar:** far left, left of the Start button, right next to the apps, or next to the system tray (default).
+- **Free on the desktop:** instead of the taskbar, the display can stand anywhere on any monitor, as one row, as a block or as a column.
+  Move it with the mouse, it snaps to the edges of the screen. It can be locked in place, and it can stay behind all windows instead of in front.
+- **At the side:** or it becomes a bar at the left or right edge of a monitor. Windows keeps its space free, like that of the taskbar, so maximized
+  windows end next to it. There are four forms: narrow with the fields one below the other or with large numbers colored by load, wide with a card for
+  every field or as a list, which suits many servers best. The space is free again as soon as you choose another place or quit the program.
 - **Arrangement:** drag the fields to where you want them, or hide them. Click a field or separator to change its options.
   With the keyboard, up and down select, left and right move, and Del removes. Changes can be undone.
 - **Separators:** line, dots, gap, color edge, area, symbol and text can be put between the fields, each as often as you like.
@@ -75,6 +85,6 @@ It hides instead of covering something:
 
 - when there is no room on the taskbar. Before that, at the chosen position, it first shrinks the space of the separators, then drops "Down" and "Up",
   then the network percentages, then the graphs, and only if that is not enough it moves to the other side of the Start button
-- while a full-screen program is running or the taskbar is hidden
-- with a vertical taskbar (not supported yet)
+- while a full-screen program is running, or in the taskbar while the taskbar is hidden
+- with a vertical taskbar (not supported yet, the other places work there too)
 - when Windows no longer reveals where the icons are, for example after a major update
