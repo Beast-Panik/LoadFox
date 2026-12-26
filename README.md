@@ -28,9 +28,11 @@ The pictures show sample values. Only one of the windows is open at a time.
   It installs to `C:\Program Files\LoadFox`, Windows asks for administrator rights once.
   To remove it, use "Installed apps" in the Windows settings. This also deletes the settings and stored passwords.
 - **Mouse over CPU:** load of every core, grouped into performance, efficiency and low-power efficiency cores. Above it clock rate, temperature and
-  power, below it the five programs that need the most.
+  power, below it the five programs that need the most, sorted by their average load over the last 15 minutes. The load right now is next to it.
+  Click the CPU field in the settings to choose 1, 5, 15 or 60 minutes, or only the load right now. Until that much time has been measured, the
+  heading tells how much it is. Programs that have ended stay in the list with a dash. Ones that run for less than 5 seconds may be missing.
 - **Mouse over RAM:** history, and the five programs that use the most memory. Programs with the same name are added up, the number of them is in brackets.
-  They are only measured while the window is open.
+  Memory is only measured while the window is open, the load for the average every 5 seconds.
 - **Mouse over GPU, network or disk:** history of the last minutes (up to 15). For the network, Down is blue and Up is orange, for the disk it is reading and writing.
 - **Network:** arrow down = Down (received), arrow up = Up (sent). The words can be hidden in the settings to save space.
   Behind the values you see the last 60 readings, Down in blue and Up in orange. Each row has its own scale up to its highest value
