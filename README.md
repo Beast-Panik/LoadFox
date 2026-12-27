@@ -98,6 +98,6 @@ It hides instead of covering something:
 
 - when there is no room on the taskbar. Before that, at the chosen position, it first shrinks the space of the separators, then drops "Down" and "Up",
   then the network percentages, then the graphs, and only if that is not enough it moves to the other side of the Start button
-- while a full-screen program is running, or in the taskbar while the taskbar is hidden
+- while a full-screen program is running, also a browser after F11, or in the taskbar while the taskbar is hidden
 - with a vertical taskbar (not supported yet, the other places work there too)
 - when Windows no longer reveals where the icons are, for example after a major update
