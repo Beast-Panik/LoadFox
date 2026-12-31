@@ -3,7 +3,7 @@
 Shows CPU, RAM, GPU, network and disk load, the battery and your Linux servers right in the Windows 11 taskbar, free on the desktop or as a bar at the side.
 Runs on 64-bit Windows 11.
 
-Made by [kiez.dev](https://kiez.dev).
+Made by [kiezfuchs.de](https://kiezfuchs.de).
 
 > **Deutsch:** Programm und Installer gibt es auch auf Deutsch. Auf einem deutschen Windows erscheinen sie von selbst so,
 > umschalten lässt sich die Sprache in den Einstellungen des Programms.
@@ -101,3 +101,7 @@ It hides instead of covering something:
 - while a full-screen program is running, also a browser after F11, or in the taskbar while the taskbar is hidden
 - with a vertical taskbar (not supported yet, the other places work there too)
 - when Windows no longer reveals where the icons are, for example after a major update
+
+## License
+
+Freeware, all rights reserved. LoadFox is free to use.
